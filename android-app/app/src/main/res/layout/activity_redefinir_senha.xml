@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#0D1B2A">
+
+    <ImageView
+        android:layout_width="180dp"
+        android:layout_height="171dp"
+        android:src="@drawable/logo"
+        android:contentDescription="Logo SLOADFIT" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Redefinir senha"
+        android:textColor="#FFFFFF"
+        android:textSize="27sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="12dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Informe seu e-mail, o código recebido e sua nova senha."
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:lineSpacingExtra="4dp"
+        android:layout_marginBottom="20dp" />
+
+    <EditText
+        android:id="@+id/edtEmailRedefinicao"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="E-mail cadastrado"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#BDBDBD"
+        android:backgroundTint="#526579"
+        android:inputType="textEmailAddress"
+        android:padding="16dp"
+        android:minHeight="56dp"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/edtCodigoRecuperacao"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Código de 8 dígitos"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#BDBDBD"
+        android:backgroundTint="#526579"
+        android:inputType="number"
+        android:maxLength="8"
+        android:padding="16dp"
+        android:minHeight="56dp"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/edtNovaSenhaRecuperacao"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nova senha"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#BDBDBD"
+        android:backgroundTint="#526579"
+        android:inputType="textPassword"
+        android:padding="16dp"
+        android:minHeight="56dp"
+        android:layout_marginBottom="20dp" />
+
+    <Button
+        android:id="@+id/btnRedefinirSenha"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="REDEFINIR SENHA"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:textSize="15sp"
+        android:backgroundTint="#0D47A1" />
+
+    <Button
+        android:id="@+id/btnVoltarRecuperacao"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="VOLTAR"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:textSize="15sp"
+        android:backgroundTint="#0D47A1"
+        android:layout_marginTop="16dp" />
+
+</LinearLayout>

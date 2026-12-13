@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#0D1B2A">
+
+    <ImageView
+        android:layout_width="180dp"
+        android:layout_height="171dp"
+        android:src="@drawable/logo"
+        android:contentDescription="Logo SLOADFIT" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Recuperar senha"
+        android:textColor="#FFFFFF"
+        android:textSize="27sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="12dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Informe seu e-mail cadastrado para receber as instruções de recuperação da sua senha."
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:lineSpacingExtra="4dp"
+        android:layout_marginBottom="28dp" />
+
+    <EditText
+        android:id="@+id/edtEmailRecuperacao"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="E-mail cadastrado"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#BDBDBD"
+        android:backgroundTint="#526579"
+        android:textAlignment="center"
+        android:inputType="textEmailAddress"
+        android:padding="16dp"
+        android:minHeight="56dp"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/btnEnviarRecuperacao"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="ENVIAR INSTRUÇÕES"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:textSize="15sp"
+        android:backgroundTint="#0D47A1" />
+
+    <Button
+        android:id="@+id/btnVoltarLogin"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="VOLTAR AO LOGIN"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:textSize="15sp"
+        android:backgroundTint="#0D47A1"
+        android:layout_marginTop="16dp" />
+
+</LinearLayout>

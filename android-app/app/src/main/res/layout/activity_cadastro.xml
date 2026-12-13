@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#0D1B2A"
+    android:scrollbars="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="32dp"
+        android:background="#0D1B2A">
+
+        <ImageView
+            android:layout_width="180dp"
+            android:layout_height="171dp"
+            android:src="@drawable/logo" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Crie sua conta"
+            android:textColor="#FFFFFF"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Preencha seus dados para criar sua conta e começar sua jornada fitness!"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:lineSpacingExtra="3dp"
+            android:layout_marginBottom="24dp" />
+
+        <EditText
+            android:id="@+id/edtNome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nome completo"
+            android:textAlignment="center"
+            android:backgroundTint="#526579"
+            android:textSize="16sp"
+            android:textColorHint="#BDBDBD"
+            android:inputType="textPersonName"
+            android:textColor="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp"
+            android:minHeight="56dp" />
+
+        <EditText
+            android:id="@+id/edtDn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Data de nascimento (DD/MM/AAAA)"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#526579"
+            android:textSize="16sp"
+            android:textAlignment="center"
+            android:textColorHint="#BDBDBD"
+            android:inputType="date"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp"
+            android:minHeight="56dp" />
+
+        <EditText
+            android:id="@+id/edtEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="E-mail"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#526579"
+            android:textSize="16sp"
+            android:textAlignment="center"
+            android:textColorHint="#BDBDBD"
+            android:inputType="textEmailAddress"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp"
+            android:minHeight="56dp" />
+
+        <EditText
+            android:id="@+id/edtTel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Número de telefone"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#526579"
+            android:textSize="16sp"
+            android:textAlignment="center"
+            android:textColorHint="#BDBDBD"
+            android:inputType="phone"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp"
+            android:minHeight="56dp" />
+
+        <EditText
+            android:id="@+id/edtSenha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Criar senha"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#526579"
+            android:textColorHint="#BDBDBD"
+            android:textSize="16sp"
+            android:textAlignment="center"
+            android:inputType="textPassword"
+            android:importantForAutofill="yes"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp"
+            android:minHeight="56dp" />
+
+        <EditText
+            android:id="@+id/edtConfirmarSenha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Confirmar senha"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#526579"
+            android:textColorHint="#BDBDBD"
+            android:textSize="16sp"
+            android:textAlignment="center"
+            android:inputType="textPassword"
+            android:importantForAutofill="yes"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp"
+            android:minHeight="56dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sua senha deve conter:\n\n• Pelo menos 8 caracteres\n• Uma letra maiúscula (A-Z)\n• Uma letra minúscula (a-z)\n• Um caractere especial (!, @, #, $)"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:lineSpacingExtra="5dp"
+            android:padding="12dp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Seção de termos e privacidade -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TERMOS E PRIVACIDADE"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Antes de criar sua conta, leia os documentos e confira como seus dados serão utilizados."
+            android:textColor="#A9B8C8"
+            android:textSize="14sp"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="14dp" />
+
+        <CheckBox
+            android:id="@+id/chkTermos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Li e aceito os Termos de Serviço."
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:buttonTint="#1E88E5"
+            android:padding="4dp"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/txtAbrirTermos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Consultar Termos de Serviço"
+            android:textColor="#64B5F6"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:paddingStart="44dp"
+            android:paddingBottom="12dp"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <CheckBox
+            android:id="@+id/chkPrivacidade"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Declaro que li o Aviso de Privacidade."
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:buttonTint="#1E88E5"
+            android:padding="4dp"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/txtAbrirPrivacidade"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Consultar Aviso de Privacidade"
+            android:textColor="#64B5F6"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:paddingStart="44dp"
+            android:paddingBottom="12dp"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <CheckBox
+            android:id="@+id/chkDadosSaude"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Autorizo o tratamento dos meus dados pessoais sensíveis de saúde para as finalidades específicas informadas."
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:buttonTint="#1E88E5"
+            android:padding="4dp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Botões -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp">
+
+            <Button
+                android:id="@+id/btnVoltar"
+                android:layout_width="0dp"
+                android:layout_height="55dp"
+                android:layout_weight="1"
+                android:text="VOLTAR"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:backgroundTint="#0D47A1"
+                android:layout_marginStart="8dp" />
+
+            <Button
+                android:id="@+id/btnCadastrar"
+                android:layout_width="0dp"
+                android:layout_height="55dp"
+                android:layout_weight="1"
+                android:text="CADASTRAR"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:backgroundTint="#0D47A1"
+                android:layout_marginEnd="8dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

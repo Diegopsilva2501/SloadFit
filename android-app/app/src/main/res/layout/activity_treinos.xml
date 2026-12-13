@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D1B2A"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Cabeçalho -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="MEUS TREINOS"
+            android:textColor="#FFFFFF"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Seu planejamento de exercícios"
+            android:textColor="#A9B8C8"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Botão para acessar o histórico -->
+        <Button
+            android:id="@+id/btnHistorico"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="MEU HISTÓRICO"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:backgroundTint="#1E88E5"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Nível de atenção -->
+        <TextView
+            android:id="@+id/txtNivelAtencao"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#1B344A"
+            android:padding="16dp"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="14dp" />
+
+        <!-- Alertas de saúde -->
+        <TextView
+            android:id="@+id/txtAlertasSaude"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#3A3020"
+            android:padding="16dp"
+            android:textColor="#FFD580"
+            android:textSize="14sp"
+            android:lineSpacingExtra="5dp"
+            android:layout_marginBottom="14dp" />
+
+        <!-- Observações dos exercícios -->
+        <TextView
+            android:id="@+id/txtObservacoesExercicios"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#1B344A"
+            android:padding="16dp"
+            android:textColor="#DCE7F1"
+            android:textSize="14sp"
+            android:lineSpacingExtra="5dp"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Título da lista -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="PLANEJAMENTO SEMANAL"
+            android:textColor="#FFFFFF"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Treinos gerados pela API -->
+        <LinearLayout
+            android:id="@+id/containerTreinos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+    </LinearLayout>
+
+</ScrollView>

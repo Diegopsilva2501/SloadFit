@@ -1,0 +1,26 @@
+
+# IntelliJ e Java
+.idea/
+*.iml
+target/
+out/
+
+# Android Studio e Gradle
+.gradle/
+**/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Variaveis e credenciais
+.env
+.env.*
+!.env.example
+
+# Kotlin
+**/.kotlin/

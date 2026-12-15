@@ -67,10 +67,10 @@ class DocumentoActivity : AppCompatActivity() {
                     Estes termos poderão ser atualizados para acompanhar mudanças no aplicativo.
 
                     Responsável pelo projeto:
-                    Diego Pereira da Silva
+                    SloadFit Project
 
                     Contato:
-                    diegopsilva2004@gmail.com
+                    sloadfit.app@gmail.com
                 """.trimIndent()
             }
 
@@ -81,10 +81,10 @@ class DocumentoActivity : AppCompatActivity() {
 
                     1. RESPONSÁVEL
 
-                    O responsável individual pelo projeto SLOADFIT é Diego Pereira da Silva.
+                    O responsável individual pelo projeto SLOADFIT é SloadFit Project.
 
                     Contato:
-                    diegopsilva2004@gmail.com
+                    sloadfit.app@gmail.com
 
                     2. DADOS UTILIZADOS
 
@@ -154,7 +154,7 @@ class DocumentoActivity : AppCompatActivity() {
                     O tratamento deverá observar o melhor interesse do adolescente.
 
                     Contato:
-                    diegopsilva2004@gmail.com
+                    sloadfit.app@gmail.com
                 """.trimIndent()
             }
 

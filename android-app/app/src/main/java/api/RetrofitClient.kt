@@ -1,12 +1,12 @@
-
 package api
 
+import com.example.sloadfit.BuildConfig
 import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory
 
 object RetrofitClient {
 
-    private const val BASE_URL = "http://192.168.1.194:8080/"
+    private const val BASE_URL = BuildConfig.BASE_URL
 
     val api: ApiService by lazy {
         Retrofit.Builder()

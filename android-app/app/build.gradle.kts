@@ -1,6 +1,11 @@
+
 plugins {
     alias(libs.plugins.android.application)
 }
+
+val sloadfitBaseUrl = providers.gradleProperty("SLOADFIT_BASE_URL")
+    .orElse("http://192.168.15.9:8080/")
+    .get()
 
 android {
     namespace = "com.example.sloadfit"
@@ -15,7 +20,13 @@ android {
         versionCode = 1
         versionName = "1.0"
 
+        buildConfigField("String", "BASE_URL", "\"$sloadfitBaseUrl\"")
+
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildFeatures {
+        buildConfig = true
     }
 
     buildTypes {
@@ -26,6 +37,7 @@ android {
             }
         }
     }
+
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
